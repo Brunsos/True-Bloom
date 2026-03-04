@@ -42,9 +42,9 @@ export function Header() {
             <Image
               src="/Logo.png"
               alt="True Bloom Tutoring"
-              width={160}
-              height={60}
-              className="h-12 w-auto"
+              width={200}
+              height={75}
+              className="h-14 md:h-16 w-auto"
               priority
             />
           </a>

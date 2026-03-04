@@ -22,9 +22,9 @@ export function Footer() {
             <Image
               src="/Logo.png"
               alt="True Bloom Tutoring"
-              width={140}
-              height={52}
-              className="h-10 w-auto brightness-0 invert mb-4"
+              width={180}
+              height={68}
+              className="h-14 w-auto brightness-0 invert mb-4"
             />
             <p className="text-gray-400 text-sm leading-relaxed">
               {SITE.tagline}. Personalized support to help students excel.

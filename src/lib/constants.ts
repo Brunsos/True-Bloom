@@ -80,14 +80,14 @@ export const HOW_IT_WORKS_STEPS = [
     title: "Get Matched with a Tutor",
     description:
       "We pair you with a tutor who fits your learning style and subject needs.",
-    image: "/Graphic_Clock.png",
+    image: "/Graphic_Consult.png",
   },
   {
     step: 3,
-    title: "See Real Results",
+    title: "Start Learning on Your Schedule",
     description:
-      "Watch grades improve with personalized, one-on-one support.",
-    image: "/Graphic_Confused.png",
+      "Begin your sessions at a time that works for you and watch your grades improve.",
+    image: "/Graphic_Clock.png",
   },
 ] as const;
 
