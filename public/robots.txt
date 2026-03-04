@@ -1,0 +1,9 @@
+# *
+User-agent: *
+Allow: /
+
+# Host
+Host: https://truebloomtutoring.com
+
+# Sitemaps
+Sitemap: https://truebloomtutoring.com/sitemap.xml
