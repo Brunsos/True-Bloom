@@ -24,7 +24,7 @@ export default function RootLayout({
       <body className={`${geistSans.variable} antialiased font-sans`}>
         <JsonLd />
         <Header />
-        <main className="pt-20">{children}</main>
+        <main className="pt-24">{children}</main>
         <Footer />
         <MobileBottomCTA />
       </body>

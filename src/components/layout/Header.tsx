@@ -36,15 +36,15 @@ export function Header() {
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-20">
+        <div className="flex items-center justify-between h-24">
           {/* Logo */}
           <a href="/" className="shrink-0">
             <Image
               src="/Logo.png"
               alt="True Bloom Tutoring"
-              width={200}
-              height={75}
-              className="h-14 md:h-16 w-auto"
+              width={240}
+              height={90}
+              className="h-16 md:h-20 w-auto"
               priority
             />
           </a>
@@ -90,7 +90,7 @@ export function Header() {
 
       {/* Mobile Menu Overlay */}
       {isMobileMenuOpen && (
-        <div className="lg:hidden fixed inset-0 top-20 bg-white z-40">
+        <div className="lg:hidden fixed inset-0 top-24 bg-white z-40">
           <nav className="flex flex-col items-center gap-6 pt-12 px-6">
             {NAV_LINKS.map((link) => (
               <a
